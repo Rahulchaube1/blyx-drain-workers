@@ -1,0 +1,30 @@
+use std::cli;
+use vendor::drain_workers::drain_workers;
+
+fn main() {
+    let mut state = drain_workers_start();
+    state = drain_workers_step(state, "drain", 3.0);
+    println!(drain_workers_command(state));
+    state = drain_workers_step(state, "stop", 0.0);
+    println!(drain_workers_command(state));
+    state = drain_workers_step(state, "finished", 3.0);
+    println!(drain_workers_command(state));
+    state = drain_workers_step(state, "stop", 0.0);
+    println!(drain_workers_command(state));
+    println!(len(drain_workers_step([], "bad", 0.0)));
+    println!(drain_workers_command(drain_workers_step(drain_workers_start(), "unrecognized", 0.0)));
+    println!(len(drain_workers_replay(args_new(), [1])));
+    let mut events = args_new();
+    events = args_push(events, "drain");
+    events = args_push(events, "finished");
+    events = args_push(events, "stop");
+    println!(drain_workers_command(drain_workers_replay(events, [3, 3, 0])));
+    let branch_0 = drain_workers_step([0, 0, 0], "drain", 0.0);
+    println!(at(branch_0, 0) == 1.0 && at(branch_0, 1) == 0.0 && drain_workers_command(branch_0) == "disable_admission");
+    let branch_1 = drain_workers_step([1, 1, 0], "finished", 1.0);
+    println!(at(branch_1, 0) == 1.0 && at(branch_1, 1) == 0.0 && drain_workers_command(branch_1) == "release_workers");
+    let branch_2 = drain_workers_step([1, 0, 0], "stop", 0.0);
+    println!(at(branch_2, 0) == 2.0 && at(branch_2, 1) == 0.0 && drain_workers_command(branch_2) == "terminate");
+    let branch_3 = drain_workers_step([1, 0, 0], "abort", 0.0);
+    println!(at(branch_3, 0) == 0.0 && at(branch_3, 1) == 0.0 && drain_workers_command(branch_3) == "enable_admission");
+}

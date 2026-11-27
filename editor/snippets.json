@@ -1,0 +1,27 @@
+{
+  "drain_workers_start": {
+    "prefix": "drain_workers_start",
+    "body": "drain_workers_start()",
+    "description": "Drain Workers \u00b7 Stop new admissions before draining the known count of active workers and terminating a deployment."
+  },
+  "drain_workers_step": {
+    "prefix": "drain_workers_step",
+    "body": "drain_workers_step(${1:snapshot}, ${2:event}, ${3:value})",
+    "description": "Drain Workers \u00b7 Stop new admissions before draining the known count of active workers and terminating a deployment."
+  },
+  "drain_workers_command": {
+    "prefix": "drain_workers_command",
+    "body": "drain_workers_command(${1:snapshot})",
+    "description": "Drain Workers \u00b7 Stop new admissions before draining the known count of active workers and terminating a deployment."
+  },
+  "drain_workers_replay": {
+    "prefix": "drain_workers_replay",
+    "body": "drain_workers_replay(${1:events}, ${2:values})",
+    "description": "Drain Workers \u00b7 Stop new admissions before draining the known count of active workers and terminating a deployment."
+  },
+  "Import drain_workers": {
+    "prefix": "use_drain_workers",
+    "body": "use vendor::drain_workers::drain_workers;",
+    "description": "Import the installed Drain Workers module"
+  }
+}

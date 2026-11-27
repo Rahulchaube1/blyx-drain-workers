@@ -1,0 +1,28 @@
+{
+  "name": "blyx-drain-workers",
+  "displayName": "Drain Workers for Blyx",
+  "publisher": "RahulChaube",
+  "version": "0.1.1",
+  "description": "Stop new admissions before draining the known count of active workers and terminating a deployment.",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Snippets"
+  ],
+  "icon": "icon.png",
+  "homepage": "https://nest.blyx-lang.space/packages/drain_workers.html",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Rahulchaube1/blyx-drain-workers.git"
+  },
+  "contributes": {
+    "snippets": [
+      {
+        "language": "blyx",
+        "path": "./snippets.json"
+      }
+    ]
+  }
+}

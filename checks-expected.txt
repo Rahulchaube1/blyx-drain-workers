@@ -1,0 +1,12 @@
+disable_admission
+reject
+release_workers
+terminate
+0
+reject
+0
+terminate
+true
+true
+true
+true
