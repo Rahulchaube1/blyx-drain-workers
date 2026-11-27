@@ -2,7 +2,7 @@
   "name": "blyx-drain-workers",
   "displayName": "Drain Workers for Blyx",
   "publisher": "RahulChaube",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Stop new admissions before draining the known count of active workers and terminating a deployment.",
   "license": "MIT",
   "engines": {

@@ -2,7 +2,9 @@
 
 Stop new admissions before draining the known count of active workers and terminating a deployment.
 
-Reliability and delivery · framework · 0.1.1
+Reliability and delivery · framework · 0.1.2
+
+Framework bird: Black-capped chickadee.
 
 ## Drive the workflow
 
@@ -30,10 +32,10 @@ blyxc native-run main.blyx -- drain 3 finished 3 stop 0
 ## Try the published project
 
 ```sh
-nest demo drain_workers@0.1.1
+nest demo drain_workers@0.1.2
 blyxc native-run drain_workers-demo/main.blyx
 ```
 
-Install with `nest add drain_workers@0.1.1` and import `vendor::drain_workers::drain_workers`.
+Install with `nest add drain_workers@0.1.2` and import `vendor::drain_workers::drain_workers`.
 
 Maintained by Rahul Chaube. [Blyx](https://www.blyx-lang.space) · [GitHub](https://github.com/Rahulchaube1) · [LinkedIn](https://www.linkedin.com/in/rahulchaube1) · [Sponsor](https://github.com/sponsors/Rahulchaube1)
