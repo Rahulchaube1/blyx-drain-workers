@@ -8,6 +8,9 @@ Reliability and delivery · framework · 0.1.2
 
 Framework bird: Black-capped chickadee.
 
+<!-- blyx-repository-traffic -->
+[![GitHub views, clones, stars and forks for blyx-drain-workers](https://raw.githubusercontent.com/Rahulchaube1/blyxxxx/refs/heads/codex/github-traffic/cards/blyx-drain-workers.svg)](https://github.com/Rahulchaube1/blyxxxx/blob/codex/github-traffic/README.md#blyx-drain-workers)
+
 ## Drive the workflow
 
 Start with `drain_workers_start()`. For each event call `drain_workers_step(snapshot, event, value)`, persist the returned snapshot, and dispatch `drain_workers_command(snapshot)` to your application’s adapter. The host owns I/O, event ordering, duplicate detection and durable command delivery. A matching event produces one command. Rejected events retain the phase and saved quantity. An invalid snapshot yields an empty vector.
